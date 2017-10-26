@@ -5,5 +5,20 @@ Welcome to the Srinithi_repo wiki!
  * Follow coding style - https://google.github.io/styleguide/pyguide.html
  * Use pylint to fix coding styles - Score greater than 8 is acceptable.
 
+File naming convention
+----------------------
+
+* don't use capital letter or camel case for file names.
+----
+ E.g, TEST.py,Test_Twist.py(Avoid creating file like this)
+----
+
+* don't use capital letter or camel case for function names
+----
+ E.g, def TEST(), def Test_New()
+----
+
+* Give meaningful names for files, variables and function.
+
 
 
